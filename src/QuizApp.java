@@ -151,6 +151,6 @@ public class QuizApp {
         System.out.println(" =================");
 
         // ===================== Save Score ==============================
-        ScoreSaver.saveScore(name, score);
+        ScoreSaver.saveScore(name, score);                                          // Calls ScoreSaver class to save the user's name and score into a file (scores.txt)
     }
 }
